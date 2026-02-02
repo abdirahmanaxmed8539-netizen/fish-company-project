@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Maanka Fish Market | Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="bg-blue-600 text-white p-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <a href="index.html" class="text-2xl font-extrabold tracking-wide flex items-center gap-2">
+        <span>🐟</span>
+        <span>Maanka Fish Market</span>
+      </a>
+
+      <nav class="flex flex-wrap items-center gap-3 text-sm sm:text-base">
+        <a href="index.html" class="px-3 py-1 rounded-full hover:bg-blue-500/20 transition">
+          Home
+        </a>
+        <a href="about.html" class="px-3 py-1 rounded-full hover:bg-blue-500/20 transition">
+          About
+        </a>
+        <a href="gallery.html" class="px-3 py-1 rounded-full hover:bg-blue-500/20 transition">
+          Gallery
+        </a>
+        <a href="contact.html" class="px-3 py-1 rounded-full bg-white text-blue-700 font-semibold">
+          Contact
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="flex-grow">
+    <section class="max-w-4xl mx-auto p-6 md:p-10">
+      <h1 class="text-3xl md:text-4xl font-extrabold text-gray-800 mb-4">
+        Contact Us
+      </h1>
+      <p class="text-gray-700 mb-6">
+        Haddii aad qabto wax su'aalo ah, dalabyo gaar ah, ama aad rabto inaad nala soo xirirto,
+        fadlan isticmaal foomka hoose ama nagala soo xiriir lambarrada iyo iimaylka ku qoran.
+      </p>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Contact Form -->
+        <form class="bg-white shadow-md rounded-xl p-6 space-y-4">
+          <div>
+            <label for="name" class="block text-sm font-semibold text-gray-700 mb-1">Magacaaga</label>
+            <input
+              type="text"
+              id="name"
+              class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+              placeholder="Magaca buuxa"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="phone" class="block text-sm font-semibold text-gray-700 mb-1">Lambarka Taleefanka</label>
+            <input
+              type="tel"
+              id="phone"
+              class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+              placeholder="+252..."
+              required
+            />
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-semibold text-gray-700 mb-1">Fariintaada</label>
+            <textarea
+              id="message"
+              rows="4"
+              class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+              placeholder="Qor fariinta aad na soo gaarsiinayso..."
+              required
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition font-semibold"
+          >
+            Dir Fariinta
+          </button>
+        </form>
+
+        <!-- Contact Info -->
+        <div class="space-y-4">
+          <h2 class="text-xl font-bold text-gray-800">Xogta Xiriirka</h2>
+          <p class="text-gray-700">
+            Maanka Fish Market<br />
+            Mogadishu, Somalia
+          </p>
+
+          <p class="text-gray-700">
+            <span class="font-semibold">Taleefan:</span> +252 61 000 0000<br />
+            <span class="font-semibold">WhatsApp:</span> +252 61 000 0000
+          </p>
+
+          <p class="text-gray-700">
+            <span class="font-semibold">Email:</span> support@maankafish.com
+          </p>
+
+          <p class="text-gray-700 text-sm">
+            Waxaan ku shaqeynaa maalin kasta oo toddobaadka ah 8:00 subaxnimo ilaa 9:00 fiidnimo.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 text-sm">
+
+      <!-- Brand / Short About -->
+      <div>
+        <h2 class="text-lg font-bold text-white mb-3 flex items-center gap-2">
+          <span>🐟</span>
+          <span>Maanka Fish Market</span>
+        </h2>
+        <p class="text-gray-400 leading-relaxed">
+          Maanka Fish Market waxa ay ku siinaysaa kalluun cusub oo tayo sare leh, adeeg degdeg ah,
+          iyo gaarsiin toos ah albaabka gurigaaga.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Links Degdeg ah</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-white transition">About</a></li>
+          <li><a href="gallery.html" class="hover:text-white transition">Gallery</a></li>
+          <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Xogta Xiriirka</h3>
+        <p class="text-gray-400">
+          Mogadishu, Somalia<br />
+          <span class="font-semibold text-gray-300">Taleefan:</span> +252 61 000 0000<br />
+          <span class="font-semibold text-gray-300">WhatsApp:</span> +252 61 000 0000
+        </p>
+        <p class="text-gray-400 mt-2">
+          <span class="font-semibold text-gray-300">Email:</span> support@maankafish.com
+        </p>
+      </div>
+
+      <!-- Opening Hours -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Saacadaha Shaqada</h3>
+        <p class="text-gray-400">
+          Isniin – Axad: 8:00 subaxnimo – 9:00 fiidnimo<br />
+          Dalabyo online ah: 24/7
+        </p>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800">
+      <p class="text-center text-xs text-gray-500 py-3">
+        © 2026 Maanka Fish Market. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Maanka Fish Market | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="bg-blue-600 text-white p-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <a href="index.html" class="text-2xl font-extrabold tracking-wide flex items-center gap-2">
+        <span>🐟</span>
+        <span>Maanka Fish Market</span>
+      </a>
+
+      <nav class="flex flex-wrap items-center gap-3 text-sm sm:text-base">
+        <a href="index.html" class="px-3 py-1 rounded-full bg-white text-blue-700 font-semibold">
+          Home
+        </a>
+        <a href="about.html" class="px-3 py-1 rounded-full hover:bg-blue-500/20 transition">
+          About
+        </a>
+        <a href="gallery.html" class="px-3 py-1 rounded-full hover:bg-blue-500/20 transition">
+          Gallery
+        </a>
+        <a href="contact.html" class="px-3 py-1 rounded-full hover:bg-blue-500/20 transition">
+          Contact
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO IMAGE -->
+  <section
+    class="relative w-full h-[60vh] md:h-[70vh] overflow-hidden"
+  >
+    <img
+      src="https://images.pexels.com/photos/128756/pexels-photo-128756.jpeg?auto=compress&cs=tinysrgb&w=1600"
+      alt="Fresh fish at Maanka Fish Market"
+      class="w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <div class="absolute inset-0 flex items-center justify-center">
+      <div class="text-center text-white px-4">
+        <h1 class="text-3xl md:text-5xl font-extrabold mb-3 drop-shadow-md">
+          Fresh Seafood Delivered to Your Door
+        </h1>
+        <p class="max-w-2xl mx-auto text-sm md:text-lg font-medium drop-shadow">
+          Dalbo ka dalbo kalluun cusub oo tayo sare leh adigoo jooga gurigaaga,
+          adeeg degdeg ah iyo qiimo jaban.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN -->
+  <main class="flex-grow flex justify-center p-4">
+    <div class="bg-white shadow-xl rounded-xl p-6 w-full max-w-md mt-8">
+
+      <h2 class="text-center text-lg font-semibold mb-4">
+       ku dalbo kalluun si online ah
+      </h2>
+
+      <!-- FORM -->
+      <form id="orderForm" class="space-y-3">
+
+        <input
+          type="text"
+          id="userName"
+          placeholder="Your Name"
+          class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          required
+        />
+
+        <input
+          type="tel"
+          id="userPhone"
+          placeholder="Phone Number"
+          class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          required
+        />
+
+        <input
+          type="text"
+          id="fishName"
+          placeholder="Fish Name (e.g Tuna)"
+          class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          required
+        />
+
+        <input
+          type="number"
+          id="fishKg"
+          placeholder="Kilograms (KG)"
+          class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+          required
+        />
+
+        <button
+          type="submit"
+          class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition"
+        >
+          📦 Submit Order
+        </button>
+      </form>
+
+      <!-- ERROR MESSAGE -->
+      <div
+        id="errorMsg"
+        class="hidden text-center text-red-600 mt-3 font-medium"
+      >
+        ❌ Please fill all inputs correctly
+      </div>
+
+      <!-- ORDER LIST -->
+      <h3 class="mt-6 font-semibold text-gray-700">
+        Orders List
+      </h3>
+
+      <ul id="orderList" class="mt-3 space-y-2"></ul>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 text-sm">
+
+      <!-- Brand / Short About -->
+      <div>
+        <h2 class="text-lg font-bold text-white mb-3 flex items-center gap-2">
+          <span>🐟</span>
+          <span>Maanka Fish Market</span>
+        </h2>
+        <p class="text-gray-400 leading-relaxed">
+          Maanka Fish Market waxa ay ku siinaysaa kalluun cusub oo tayo sare leh, adeeg degdeg ah,
+          iyo gaarsiin toos ah albaabka gurigaaga.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Links Degdeg ah</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-white transition">About</a></li>
+          <li><a href="gallery.html" class="hover:text-white transition">Gallery</a></li>
+          <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Xogta Xiriirka</h3>
+        <p class="text-gray-400">
+          Mogadishu, Somalia<br />
+          <span class="font-semibold text-gray-300">Taleefan:</span> +252 61 000 0000<br />
+          <span class="font-semibold text-gray-300">WhatsApp:</span> +252 61 000 0000
+        </p>
+        <p class="text-gray-400 mt-2">
+          <span class="font-semibold text-gray-300">Email:</span> support@maankafish.com
+        </p>
+      </div>
+
+      <!-- Opening Hours -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Saacadaha Shaqada</h3>
+        <p class="text-gray-400">
+          Isniin – Axad: 8:00 subaxnimo – 9:00 fiidnimo<br />
+          Dalabyo online ah: 24/7
+        </p>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800">
+      <p class="text-center text-xs text-gray-500 py-3">
+        © 2026 Maanka Fish Market. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
